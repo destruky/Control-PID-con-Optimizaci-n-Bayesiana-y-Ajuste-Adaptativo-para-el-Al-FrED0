@@ -1,0 +1,4 @@
+Sim hotend SP=200.0°C T_init=150.0°C T_end=1000.0s
+PID Normal: Kp=25.0 Ki=2.5 Kd=1.5 | rise=39.4s OS=1.13% ts=76.5s ess=0.0524 ITAE=45288
+PID Tuner: Kp=55.09 Ki=2.92 Kd=0.0 | rise=45.0s OS=0.03% ts=71.8s ess=0.0556 ITAE=39792
+BO Fijo: Kp=35.0 Ki=4.0 Kd=3.0 | rise=39.3s OS=0.71% ts=67.6s ess=0.0403 ITAE=33706
